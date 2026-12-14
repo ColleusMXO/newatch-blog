@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>メンタル on たちばなこうたろうの寝ワッチ通信</title>
-		<link>http://localhost:1313/ColleusMXO/newatch-blog/tags/%E3%83%A1%E3%83%B3%E3%82%BF%E3%83%AB/</link>
+		<link>https://github.com/ColleusMXO/newatch-blog/tags/%E3%83%A1%E3%83%B3%E3%82%BF%E3%83%AB/</link>
 		<description>Recent content in メンタル on たちばなこうたろうの寝ワッチ通信</description>
 		<generator>Hugo</generator>
 		<language>ja-JP</language>
@@ -12,19 +12,19 @@
 		
 			<lastBuildDate>Fri, 23 Oct 2026 00:00:00 +0900</lastBuildDate>
 		
-			<atom:link href="http://localhost:1313/ColleusMXO/newatch-blog/tags/%E3%83%A1%E3%83%B3%E3%82%BF%E3%83%AB/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://github.com/ColleusMXO/newatch-blog/tags/%E3%83%A1%E3%83%B3%E3%82%BF%E3%83%AB/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>島が見えると嬉しい</title>
-				<link>http://localhost:1313/ColleusMXO/newatch-blog/posts/2026_10/20261023/</link>
+				<link>https://github.com/ColleusMXO/newatch-blog/posts/2026_10/20261023/</link>
 				<pubDate>Fri, 23 Oct 2026 00:00:00 +0900</pubDate>
-				<guid>http://localhost:1313/ColleusMXO/newatch-blog/posts/2026_10/20261023/</guid>
+				<guid>https://github.com/ColleusMXO/newatch-blog/posts/2026_10/20261023/</guid>
 				<description>&lt;p&gt;今日は、朝お風呂掃除でしたが稚内入港が近づいてきていたので、清水を使ってお風呂を入れました。&#xA;お風呂を入れるのは14:30頃のワッチをする人の仕事だったので、うっかりしていましたが、清水でお風呂を入れる際には掃除してすぐヒーターをオンにしないといけなかったです。&#xA;それぞれのルール自体は理解できていても、臨機応変に対応するのが難しいです。&#xA;今日のワッチ中は稚内港が近かったので回転数や可変ピッチプロペラのピッチが小刻みに変化しました。そういう場合は、現在の回転数とピッチを書いて、「適宜」と書けばいいと習いました。&#xA;また、航走停止したときは、一旦甲板にあがって、港外なのか、港内なのかを確認して○○港内投錨泊と書くと教わりました。ただ、沖で流しておく場合もあります。その判断をしなければならないそうです。&#xA;そして、レーザー温度計を一回落としてしまったのですが、それをもう一度壁に掛ける時に紐がよれてしまったようです。気を付けたいです。&#xA;停泊中に、サービス海水ポンプを止めて、空調機の部品交換をして防蝕亜鉛を入れる仕事をするから、サービス海水ポンプとその系統を確認しておけと言われました。&#xA;その間に、床プレートにフタがついている部分について新たな発見をしました。いままでは、バルブについたぼろぼろのプレートを睨んでそのバルブの判断をしていたのですが、フタをひっくり返すとシールで名前が貼ってありました。&#xA;これで、もう少し悩まずにバルブをひねることが出来そうです。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>心の波も激しい</title>
-				<link>http://localhost:1313/ColleusMXO/newatch-blog/posts/2026_10/20261021/</link>
+				<link>https://github.com/ColleusMXO/newatch-blog/posts/2026_10/20261021/</link>
 				<pubDate>Wed, 21 Oct 2026 00:00:00 +0900</pubDate>
-				<guid>http://localhost:1313/ColleusMXO/newatch-blog/posts/2026_10/20261021/</guid>
+				<guid>https://github.com/ColleusMXO/newatch-blog/posts/2026_10/20261021/</guid>
 				<description>&lt;p&gt;昨晩21時ごろから北の海は時化が激しかったです。&#xA;朝4時ごろには、部屋の本棚が倒れ、部屋に置いてあった横向きのトランクケースは部屋中に動き回りました。&#xA;隣の部屋で何かが倒れる音がして、悲鳴もあがりました。&#xA;今日は朝ごはんの後、昨晩書いた配管図をファーストに見せに行きました。細かい部分で間違っている部分もあったようですが、大方合っていたようです。&#xA;早く覚えて、一人で見れるようになりたいです。&#xA;今日の揺れの状態では、FO系統を見るのは危ないと思い、補機の始動方法の復習をしました。&lt;/p&gt;</description>
 			</item>
 	</channel>

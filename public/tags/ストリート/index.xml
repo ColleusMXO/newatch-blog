@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>ストリート on たちばなこうたろうの寝ワッチ通信</title>
-		<link>http://localhost:1313/ColleusMXO/newatch-blog/tags/%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88/</link>
+		<link>https://github.com/ColleusMXO/newatch-blog/tags/%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88/</link>
 		<description>Recent content in ストリート on たちばなこうたろうの寝ワッチ通信</description>
 		<generator>Hugo</generator>
 		<language>ja-JP</language>
@@ -12,12 +12,12 @@
 		
 			<lastBuildDate>Sun, 18 Oct 2026 00:00:00 +0900</lastBuildDate>
 		
-			<atom:link href="http://localhost:1313/ColleusMXO/newatch-blog/tags/%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://github.com/ColleusMXO/newatch-blog/tags/%E3%82%B9%E3%83%88%E3%83%AA%E3%83%BC%E3%83%88/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>虹は凶兆</title>
-				<link>http://localhost:1313/ColleusMXO/newatch-blog/posts/2026_10/20261018/</link>
+				<link>https://github.com/ColleusMXO/newatch-blog/posts/2026_10/20261018/</link>
 				<pubDate>Sun, 18 Oct 2026 00:00:00 +0900</pubDate>
-				<guid>http://localhost:1313/ColleusMXO/newatch-blog/posts/2026_10/20261018/</guid>
+				<guid>https://github.com/ColleusMXO/newatch-blog/posts/2026_10/20261018/</guid>
 				<description>&lt;p&gt;今日は朝から小樽港近くで虹が出ていました。&#xA;サンジ君は、「虹が出ると荒れんだ。」と教えてくれました。&#xA;陸ではみんな喜びますが、海での虹は凶兆だそうです。&#xA;朝食後主機の起動を任されました。&#xA;結果はだいたいの流れが間違っていなかったという評で、成功でした。&#xA;ただ、最後のインジケータコックを閉め忘れたこと。もし、閉め忘れてたら、起動したとき音がなるから気付くこと。&#xA;コックは、軽くでいいけど最後まで閉めること。指摘されました。&#xA;ターニングする際に、はずみ車の上の方の歯に噛ませないと固いということも教わりました。&#xA;その後揚錨を始めるころになると海が荒れ模様となり、小樽の波止場に、5mくらいの波が打ち付けていたのが見えました。&#xA;仕事を終えワッチを始めると揺れが強くなり、8度程度の傾きが5秒くらいの波長で来るようになりました。&#xA;ワッチ中に座る椅子が大きく動き始めたほどです。最初は元気だったのですが、1時間もたつと具合が悪くなってきました。&lt;/p&gt;</description>
 			</item>
 	</channel>

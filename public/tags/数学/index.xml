@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>数学 on たちばなこうたろうの寝ワッチ通信</title>
-		<link>http://localhost:1313/ColleusMXO/newatch-blog/tags/%E6%95%B0%E5%AD%A6/</link>
+		<link>https://github.com/ColleusMXO/newatch-blog/tags/%E6%95%B0%E5%AD%A6/</link>
 		<description>Recent content in 数学 on たちばなこうたろうの寝ワッチ通信</description>
 		<generator>Hugo</generator>
 		<language>ja-JP</language>
@@ -12,19 +12,19 @@
 		
 			<lastBuildDate>Fri, 04 Dec 2026 00:00:00 +0900</lastBuildDate>
 		
-			<atom:link href="http://localhost:1313/ColleusMXO/newatch-blog/tags/%E6%95%B0%E5%AD%A6/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://github.com/ColleusMXO/newatch-blog/tags/%E6%95%B0%E5%AD%A6/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>数学を趣味に活かそう！</title>
-				<link>http://localhost:1313/ColleusMXO/newatch-blog/posts/2026_12/20261204/</link>
+				<link>https://github.com/ColleusMXO/newatch-blog/posts/2026_12/20261204/</link>
 				<pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
-				<guid>http://localhost:1313/ColleusMXO/newatch-blog/posts/2026_12/20261204/</guid>
+				<guid>https://github.com/ColleusMXO/newatch-blog/posts/2026_12/20261204/</guid>
 				<description>&lt;p&gt;世の中には、数学不要論を唱える人がいます。その理由としてあげられるのは、微分積分などの高度な数学は実生活で使わないから。というのが多いです。&#xA;その議論は、「微分積分は使うだろ」というインテリ層と、「使う事は無い」という人との対立になってしまいます。世界の見え方の違いで生まれる分断が深まってしまったり、水掛け論になってしまうことが多いです。&#xA;数学の教員免許を取得した私に言わせれば、数学の単元で何を学ぶべきか、と数学そのものが不要か。ということは分けて考えなければなりません。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>波浪警報</title>
-				<link>http://localhost:1313/ColleusMXO/newatch-blog/posts/2026_11/20261112/</link>
+				<link>https://github.com/ColleusMXO/newatch-blog/posts/2026_11/20261112/</link>
 				<pubDate>Thu, 12 Nov 2026 00:00:00 +0900</pubDate>
-				<guid>http://localhost:1313/ColleusMXO/newatch-blog/posts/2026_11/20261112/</guid>
+				<guid>https://github.com/ColleusMXO/newatch-blog/posts/2026_11/20261112/</guid>
 				<description>&lt;p&gt;今日は朝4時からのワッチに間に合いました。よかったです。&#xA;昼前から小樽は波が強くなり、かなり揺れました。&#xA;8時に終わったワッチのあと、昼ごはんまで休んで、お菓子を食べたりして過ごしてました。&#xA;ただ、酔ってきて休んでも休んでる感じがしなくて、気持ち悪くなりました。&#xA;そこで、2時間くらい追加で休みました。また、主体的な気持ちが少し下がりました。&#xA;気持ち関係なく、やれる仕事なのはいいですけど、少し暇＋孤独すぎます。&#xA;朝から夕ご飯までは、制服着用で自由も少ないですから、部屋をもっと自由にしたいです。&#xA;即応待機は、ネットを見れるのに、どこにも行けない。揺れて気持ち悪い。という、陸の悪いところと、海の悪いところを組み合わせた感じなのであまり好きではありません。&#xA;ネットが繋がったところで、した意味のあることは従妹にLINEしたくらいです。&#xA;だから、私としては、沖に出て海で仕事をしたいです。&lt;/p&gt;</description>
 			</item>
 	</channel>

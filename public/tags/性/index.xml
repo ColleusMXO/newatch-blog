@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>性 on たちばなこうたろうの寝ワッチ通信</title>
-		<link>http://localhost:1313/ColleusMXO/newatch-blog/tags/%E6%80%A7/</link>
+		<link>https://github.com/ColleusMXO/newatch-blog/tags/%E6%80%A7/</link>
 		<description>Recent content in 性 on たちばなこうたろうの寝ワッチ通信</description>
 		<generator>Hugo</generator>
 		<language>ja-JP</language>
@@ -12,12 +12,12 @@
 		
 			<lastBuildDate>Wed, 07 Oct 2026 00:00:00 +0900</lastBuildDate>
 		
-			<atom:link href="http://localhost:1313/ColleusMXO/newatch-blog/tags/%E6%80%A7/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://github.com/ColleusMXO/newatch-blog/tags/%E6%80%A7/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>いままでで一番不思議だったこと</title>
-				<link>http://localhost:1313/ColleusMXO/newatch-blog/posts/2026_10/20261007/</link>
+				<link>https://github.com/ColleusMXO/newatch-blog/posts/2026_10/20261007/</link>
 				<pubDate>Wed, 07 Oct 2026 00:00:00 +0900</pubDate>
-				<guid>http://localhost:1313/ColleusMXO/newatch-blog/posts/2026_10/20261007/</guid>
+				<guid>https://github.com/ColleusMXO/newatch-blog/posts/2026_10/20261007/</guid>
 				<description>&lt;p&gt;今日の仕事は、ボートに実際に乗って操縦訓練をすることでした。甲板機械は、資格が無くても操縦できるきまりですが、今日は小型一級船舶を取得している人が訓練しました。&#xA;先輩機関士がネタにしていた航海士は、頼りない動きながらも大抵のことが出来るのに対し、ネタにしてはいけない感じだった甲板員は不器用さが目立つ感じでした。&#xA;ネタにしていいかしてはいけないかは、結局仕事できるかどうかと言うことかもしれないなと思いました。&lt;br&gt;&#xA;そのあとは、機関室に戻って機関場の海水ポンプに詰まっていた海藻を除去する仕事をしました。結構大変で、1号発電機を始動、２号発電機を停止、海藻を除去、２号発電機を始動、１号発電機を停止。&#xA;４回も機械を触らないと終わることが出来ませんでした。海水ポンプの圧力が下がると発電機が過熱してしまうらしくて、この仕事は結構重要だそうです。機関士は必要ですね。&lt;/p&gt;</description>
 			</item>
 	</channel>

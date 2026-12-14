@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>カード on たちばなこうたろうの寝ワッチ通信</title>
-		<link>http://localhost:1313/ColleusMXO/newatch-blog/tags/%E3%82%AB%E3%83%BC%E3%83%89/</link>
+		<link>https://github.com/ColleusMXO/newatch-blog/tags/%E3%82%AB%E3%83%BC%E3%83%89/</link>
 		<description>Recent content in カード on たちばなこうたろうの寝ワッチ通信</description>
 		<generator>Hugo</generator>
 		<language>ja-JP</language>
@@ -12,19 +12,19 @@
 		
 			<lastBuildDate>Sat, 10 Oct 2026 00:00:00 +0900</lastBuildDate>
 		
-			<atom:link href="http://localhost:1313/ColleusMXO/newatch-blog/tags/%E3%82%AB%E3%83%BC%E3%83%89/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://github.com/ColleusMXO/newatch-blog/tags/%E3%82%AB%E3%83%BC%E3%83%89/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>尊敬している人-いむなドラフト-</title>
-				<link>http://localhost:1313/ColleusMXO/newatch-blog/posts/2026_10/20261010/</link>
+				<link>https://github.com/ColleusMXO/newatch-blog/posts/2026_10/20261010/</link>
 				<pubDate>Sat, 10 Oct 2026 00:00:00 +0900</pubDate>
-				<guid>http://localhost:1313/ColleusMXO/newatch-blog/posts/2026_10/20261010/</guid>
+				<guid>https://github.com/ColleusMXO/newatch-blog/posts/2026_10/20261010/</guid>
 				<description>&lt;p&gt;今日の仕事は掃除と船洗いでした。船洗いでは、廊下に貼ってある敷物をともに出して水洗いしました。結構量があって大変でした。&#xA;そして、昨日の朝佐渡を出発し、今日の朝には青森の沖にいました。海岸沿いに風車が沢山見えて、本州の日本海側には風力発電が沢山ある事を知りました。&#xA;津軽海峡に入ったくらいから海が穏やかになり、風も心地よい感じになりました。後ろを見ると知内発電所が見え、前には函館山や五稜郭のタワーが見えました。&#xA;最初見た時は、青森と北海道って意外と近いな。と思いましたが、両方北海道でした。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>タグのテスト</title>
-				<link>http://localhost:1313/ColleusMXO/newatch-blog/posts/tag_test/</link>
+				<link>https://github.com/ColleusMXO/newatch-blog/posts/tag_test/</link>
 				<pubDate>Sat, 12 Sep 2026 00:00:00 +0900</pubDate>
-				<guid>http://localhost:1313/ColleusMXO/newatch-blog/posts/tag_test/</guid>
+				<guid>https://github.com/ColleusMXO/newatch-blog/posts/tag_test/</guid>
 				<description>&lt;p&gt;&lt;strong&gt;このブログには、船タグが付いています。&lt;/strong&gt;&#xA;&lt;strong&gt;このブログには、児童書タグが付いています。&lt;/strong&gt;&#xA;&lt;strong&gt;このブログには、女タグが付いています。&lt;/strong&gt;&#xA;&lt;strong&gt;このブログには、キャリアタグが付いています。&lt;/strong&gt;&#xA;&lt;strong&gt;このブログには、カードタグが付いています。&lt;/strong&gt;&#xA;&lt;strong&gt;このブログには、画像付きブログタグが付いています。&lt;/strong&gt;&lt;/p&gt;</description>
 			</item>
 	</channel>

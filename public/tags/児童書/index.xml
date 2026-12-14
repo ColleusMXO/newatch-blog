@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>児童書 on たちばなこうたろうの寝ワッチ通信</title>
-		<link>http://localhost:1313/ColleusMXO/newatch-blog/tags/%E5%85%90%E7%AB%A5%E6%9B%B8/</link>
+		<link>https://github.com/ColleusMXO/newatch-blog/tags/%E5%85%90%E7%AB%A5%E6%9B%B8/</link>
 		<description>Recent content in 児童書 on たちばなこうたろうの寝ワッチ通信</description>
 		<generator>Hugo</generator>
 		<language>ja-JP</language>
@@ -12,26 +12,26 @@
 		
 			<lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0900</lastBuildDate>
 		
-			<atom:link href="http://localhost:1313/ColleusMXO/newatch-blog/tags/%E5%85%90%E7%AB%A5%E6%9B%B8/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://github.com/ColleusMXO/newatch-blog/tags/%E5%85%90%E7%AB%A5%E6%9B%B8/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>知られざる名作 -プリンセスになろうシリーズ-</title>
-				<link>http://localhost:1313/ColleusMXO/newatch-blog/posts/2026_12/20261203/</link>
+				<link>https://github.com/ColleusMXO/newatch-blog/posts/2026_12/20261203/</link>
 				<pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
-				<guid>http://localhost:1313/ColleusMXO/newatch-blog/posts/2026_12/20261203/</guid>
+				<guid>https://github.com/ColleusMXO/newatch-blog/posts/2026_12/20261203/</guid>
 				<description>&lt;p&gt;今日は、もっと知られてほしいという本について語っていきたいと思います。&#xA;児童書は、数多く出版されますが、残っていくのは一部のものだけです。そして、子供が読者層のメインであることから、ネットに感想なども残りにくく、消えていくものがほとんどです。&#xA;今回は、そのような本を拾い上げて、紹介してみようと思います。&#xA;&lt;img src=&#34;https://prcdn.freetls.fastly.net/release_image/4702/2075/4702-2075-a3678c49b50ae5a7d5c53c1a948bf666-3008x2000.jpg?width=1950&amp;amp;height=1350&amp;amp;quality=85%2C65&amp;amp;format=jpeg&amp;amp;auto=webp&amp;amp;fit=bounds&amp;amp;bg-color=fff&#34; alt=&#34;&#34;&gt;&#xA;今回紹介するのは、&lt;a href=&#34;https://x.com/shizukufukaya&#34;&gt;深谷しずく&lt;/a&gt;さんの「えあそびブックおほしさまのくにのプリンセスになろう」「えあそびブックようせいのくにのプリンセスになろう」「えあそびブックにんぎょのくにのプリンセスになろう」のプリンセスになろうシリーズ３部作です。　　&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>本を出すと、幸運が訪れる -夢貸し屋ももや編-</title>
-				<link>http://localhost:1313/ColleusMXO/newatch-blog/posts/2026_11/20261128/</link>
+				<link>https://github.com/ColleusMXO/newatch-blog/posts/2026_11/20261128/</link>
 				<pubDate>Sat, 28 Nov 2026 00:00:00 +0900</pubDate>
-				<guid>http://localhost:1313/ColleusMXO/newatch-blog/posts/2026_11/20261128/</guid>
+				<guid>https://github.com/ColleusMXO/newatch-blog/posts/2026_11/20261128/</guid>
 				<description>&lt;p&gt;私は、どうして趣味のことについて本を出すのか？そこまでどうしてやれるのか？と聞かれたことがあります。&#xA;その問いに答えます。はじめての本を出す前には、私はつぎのようなことをモチベーションにしていました。&lt;/p&gt;</description>
 			</item>
 			<item>
 				<title>タグのテスト</title>
-				<link>http://localhost:1313/ColleusMXO/newatch-blog/posts/tag_test/</link>
+				<link>https://github.com/ColleusMXO/newatch-blog/posts/tag_test/</link>
 				<pubDate>Sat, 12 Sep 2026 00:00:00 +0900</pubDate>
-				<guid>http://localhost:1313/ColleusMXO/newatch-blog/posts/tag_test/</guid>
+				<guid>https://github.com/ColleusMXO/newatch-blog/posts/tag_test/</guid>
 				<description>&lt;p&gt;&lt;strong&gt;このブログには、船タグが付いています。&lt;/strong&gt;&#xA;&lt;strong&gt;このブログには、児童書タグが付いています。&lt;/strong&gt;&#xA;&lt;strong&gt;このブログには、女タグが付いています。&lt;/strong&gt;&#xA;&lt;strong&gt;このブログには、キャリアタグが付いています。&lt;/strong&gt;&#xA;&lt;strong&gt;このブログには、カードタグが付いています。&lt;/strong&gt;&#xA;&lt;strong&gt;このブログには、画像付きブログタグが付いています。&lt;/strong&gt;&lt;/p&gt;</description>
 			</item>
 	</channel>

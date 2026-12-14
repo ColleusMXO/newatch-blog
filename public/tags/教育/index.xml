@@ -2,7 +2,7 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
 	<channel>
 		<title>教育 on たちばなこうたろうの寝ワッチ通信</title>
-		<link>http://localhost:1313/ColleusMXO/newatch-blog/tags/%E6%95%99%E8%82%B2/</link>
+		<link>https://github.com/ColleusMXO/newatch-blog/tags/%E6%95%99%E8%82%B2/</link>
 		<description>Recent content in 教育 on たちばなこうたろうの寝ワッチ通信</description>
 		<generator>Hugo</generator>
 		<language>ja-JP</language>
@@ -12,12 +12,12 @@
 		
 			<lastBuildDate>Tue, 03 Nov 2026 00:00:00 +0900</lastBuildDate>
 		
-			<atom:link href="http://localhost:1313/ColleusMXO/newatch-blog/tags/%E6%95%99%E8%82%B2/index.xml" rel="self" type="application/rss+xml" />
+			<atom:link href="https://github.com/ColleusMXO/newatch-blog/tags/%E6%95%99%E8%82%B2/index.xml" rel="self" type="application/rss+xml" />
 			<item>
 				<title>いわゆる「抜け」がある人のメリット</title>
-				<link>http://localhost:1313/ColleusMXO/newatch-blog/posts/2026_11/20261103/</link>
+				<link>https://github.com/ColleusMXO/newatch-blog/posts/2026_11/20261103/</link>
 				<pubDate>Tue, 03 Nov 2026 00:00:00 +0900</pubDate>
-				<guid>http://localhost:1313/ColleusMXO/newatch-blog/posts/2026_11/20261103/</guid>
+				<guid>https://github.com/ColleusMXO/newatch-blog/posts/2026_11/20261103/</guid>
 				<description>&lt;p&gt;今日は朝から補機の補修を見学しました。&#xA;昨日の午後3時から水漏れがしていたようで、朝に補修をしていました。&#xA;まず、カッター等で元からついている補修具を除去します。次に、アーロンテープという水圧に耐性があるテープで巻きます。その後、ゴムテープで巻いて補強します。&#xA;それで完成です。今回は、液状のゴム補修具、Shoe GOOを最初に使っていましたが、効果は不明でした。&#xA;今日は船長命令で移動するものの固定などが指示されていました。一日を通して揺れていましたが、そこまで激しくはありませんでした。&#xA;そろそろ、稚内につくので、明日で先輩と一緒にワッチを取るのは最後かもしれません。&#xA;今日は、大学４年生の５月に行った教育実習の話をしたら、大ウケでした。何故なら、私が教育実習に行った筑波大学附属高等学校の実習生への扱いが、結構酷かったからです。&#xA;というのも、私は第一回の授業をある程度成功します。数日後に次の授業をしようとしたら、PCがプロジェクターにつながりません。&#xA;準備していたスライドが使えないまま、学習指導案の記憶を頼りに板書をして授業を執り行い、何とか切り抜けました。&#xA;その後、指導教員から「実習生史上最悪の授業だった」「打合せしていた部分が全然入ってないじゃないか」と、授業後の振り返りでこっぴどく怒られました。&#xA;というのも、スライドを見ながら全体の流れを思い出そうとしていたので、とっさに板書に切り替えたら、説明に抜けが出てしまったのです。&#xA;この一件があり、授業前に早めに登校して動作確認をするようになったり、パワポに頼らずに説明できるようになるまで練習するようになりました。&#xA;つまり、事前準備への気合が入るようになりました。そのため、ハプニングについて良い面はあったのですが、その後8回授業して、一度も接続不良になりませんでした。となると、このハプニングは必然だったのかもしれないと思いました。&#xA;この話をすると、「それは先生が仕組んだね」と先輩に言われ、「そういうシゴキ方があるんだな」と大ウケでした。&lt;/p&gt;</description>
 			</item>
 	</channel>
