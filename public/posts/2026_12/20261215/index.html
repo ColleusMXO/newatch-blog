@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en"><head><script src="/ColleusMXO/newatch-blog/livereload.js?mindelay=10&amp;v=2&amp;port=1313&amp;path=ColleusMXO/newatch-blog/livereload" data-no-instant defer></script>
+<title>新ブログ製品版リリース</title>
+
+
+
+
+<meta charset="utf-8">
+<meta name="X-UA-Compatible" content="IE=edge">
+<meta name="google-site-verification" content="">
+<meta content="width=device-width, initial-scale=1.0, maximum-scale=5, user-scalable=5" name="viewport">
+<meta content="telephone=no" name="format-detection">
+<meta name="description" content="">
+<meta name="renderer" content="webkit">
+<meta name="theme-color" content="#ffffff">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+      <script src="/ColleusMXO/newatch-blog/js/toc.js"></script>
+    
+    <link type="text/css" rel="stylesheet" href="/ColleusMXO/newatch-blog/vendor/css/bootstrap.min.css">
+
+<link rel="stylesheet" href="/ColleusMXO/newatch-blog/scss/dark-mode.min.6c9b4c2290542df75010d1640eac4339c754ccff3c9b43fc81a23c94e7e12eaf.css" integrity="sha256-bJtMIpBULfdQENFkDqxDOcdUzP88m0P8gaI8lOfhLq8=" media="screen">
+
+
+<link rel="stylesheet"
+          href="https://fonts.googleapis.com/css?family=Material+Icons">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script>
+  if (localStorage.getItem("disable-goatcounter") !== "true") {
+    const script = document.createElement("script");
+    script.dataset.goatcounter = "https://newatch.goatcounter.com/count";
+    script.async = true;
+    script.src = "https://gc.zgo.at/count.js";
+    document.head.appendChild(script);
+  }
+</script>
+<link rel="stylesheet" href="/ColleusMXO/newatch-blog/css/custom.css">
+
+</head>
+<body>
+    	<div id="app"><div class="single-column-drawer-container" id="drawer"
+     v-bind:class="{ 'single-column-drawer-container-active': isDrawerOpen }">
+    <div class="drawer-content">
+        <div class="drawer-menu">
+            
+            
+            
+                
+                
+                
+                
+                
+                <a class="a-block drawer-menu-item false" href="/ColleusMXO/newatch-blog/search/">
+                    検索
+                </a>
+                
+            
+            
+            <div class="toc">
+
+
+	<div class="toc-content">
+	
+		
+		
+		
+		<center>- CATALOG -</center>
+		
+		
+		<ul>
+			
+				
+				
+					
+						
+						
+						
+						
+							
+								
+									<ul>
+								
+							
+						
+						
+							<li>
+								<a href="#%e4%b8%b8%e5%88%88%e3%82%8a%e3%83%90%e3%82%ab%e6%b0%97%e4%bb%99%e6%b2%bc%e3%81%ab%e5%88%b0%e7%9d%80" class="nav-丸刈りバカ気仙沼に到着">
+									丸刈りバカ、気仙沼に到着。
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#%e3%83%9b%e3%83%bc%e3%83%a0%e3%83%9a%e3%83%bc%e3%82%b8%e3%81%ae%e8%bf%bd%e5%8a%a0" class="nav-ホームページの追加">
+									ホームページの追加
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#%e3%83%ac%e3%82%a4%e3%82%a2%e3%82%a6%e3%83%88%e3%81%ae%e5%88%b7%e6%96%b0" class="nav-レイアウトの刷新">
+									レイアウトの刷新
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#%e3%83%8a%e3%82%a4%e3%83%88%e3%83%a2%e3%83%bc%e3%83%89%e3%83%8f%e3%82%a4%e3%82%b3%e3%83%b3%e3%83%88%e3%83%a9%e3%82%b9%e3%83%88%e3%83%a2%e3%83%bc%e3%83%89" class="nav-ナイトモードハイコントラストモード">
+									ナイトモード（ハイコントラストモード）
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#%e3%82%bf%e3%82%b0%e3%81%ae%e6%95%b4%e7%90%86" class="nav-タグの整理">
+									タグの整理
+								</a>
+							</li>
+						
+						
+					
+				
+			
+		</ul>
+	</div>
+
+</div>
+            
+        </div>
+    </div>
+</div>
+<transition name="fade">
+    <div id="drawer-mask" v-bind:class="{ 'single-column-drawer-mask': mounted }" v-if="isDrawerOpen" v-on:click="toggleDrawer"></div>
+</transition>
+<nav id="navBar" class="navbar sticky-top navbar-light single-column-nav-container">
+    <div id="navBackground" class="nav-background"></div>
+    <div class="container container-narrow nav-content">
+        <button id="nav_dropdown_btn" class="nav-dropdown-toggle" type="button" v-on:click="toggleDrawer">
+            <i class="material-icons">
+                menu
+            </i>
+        </button>
+        <a id="navTitle" class="navbar-brand" href="http://localhost:1313/ColleusMXO/newatch-blog/">
+            たちばなこうたろうの寝ワッチ通信
+        </a>
+        
+        <button type="button" class="nav-darkmode-toggle" id="darkModeToggleButton2">
+            <i class="material-icons" id="darkModeToggleIcon2">
+                dark_mode
+            </i>
+        </button>
+        
+    </div>
+</nav>
+<div class="single-column-header-container" id="pageHead"
+     v-bind:style="{ transform: 'translateZ(0px) translateY('+.3*scrollY+'px)', opacity: 1-navOpacity }">
+    <a href="http://localhost:1313/ColleusMXO/newatch-blog/">
+        <div class="single-column-header-title">たちばなこうたろうの寝ワッチ通信</div>
+        
+
+    </a>
+</div>
+
+            <div id="content">
+                <div id="streamContainer" class="stream-container">
+
+    <div class="post-list-container post-list-container-shadow">
+        <div class="post">
+            
+            
+            
+                
+            
+
+            <div class="post-head-wrapper"
+                
+                    
+                    
+                    style="background-image: url('/ColleusMXO/newatch-blog/posts/2026_12/20261215/kanaebridge.jpg')"
+                    
+                
+            >
+                <div class="post-title">
+                    新ブログ製品版リリース
+                    
+                    <div class="post-meta">
+					
+					<time itemprop="datePublished">
+						2026-12-15 00:00
+					</time>
+					
+
+					
+
+					
+						<i class="material-icons" style="">label</i>
+						
+							<a href="/ColleusMXO/newatch-blog/tags/%E4%BB%95%E4%BA%8B/">
+								仕事
+							</a>
+							&nbsp;
+						
+							<a href="/ColleusMXO/newatch-blog/tags/%E8%88%B9/">
+								船
+							</a>
+							&nbsp;
+						
+					
+
+					
+				</div>
+                </div>
+            </div>
+            
+            <div class="post-body-wrapper">
+                
+                <div class="post-body" v-pre>
+                
+                    <h2 id="丸刈りバカ気仙沼に到着">丸刈りバカ、気仙沼に到着。</h2>
+<p>気仙沼駅から、波止場までが、結構遠くて、バスに乗ってから15分歩きました。
+鉄工所の仕事が停滞していたらしく、今日から船に泊まるかと思っていましたが、ホテル泊でした。
+めずらしく、元マグロ漁船、カニ漁船のおっちゃんが話しかけてきて、「送ってやる。」と言われました。
+そのおっちゃんと、買い出しに行って、ホテルの部屋で24時ごろまでカツオを刺身に、ビールと焼酎を飲んでいました。
+そのおじさんが言うには、吸排気弁のタペットクリアランスを調整したり、燃料弁を外して油圧を調整できるくらいの整備力を付けろよ。という事を言われました。
+おじさんは、海技免状機関3級を持っているので、マルハの遠洋カニ籠漁船で大活躍！1年航海で2200万円稼いだことがある、と言っていました。アフリカでカニが取れるなんて、初めて聞きました。
+でも、仕事一筋だったから、奥さんに子供をまかせっきりだったので、頭が上がらないし、子どもには顔向けできないと言っていました。
+たしかに、マグロ漁船半年航海のったあと、鉄工所にバイトで入れてもらって、整備の仕事を覚えて、力を付けたと言っていました。
+僕だったら、マグロ漁船半年も頑張ったら、盛大に遊びたいと思っちゃいますが、機関長経験者は違いますね。
+こういう会話で一つずつ新しいことを覚えていきたいです。タペットクリアランスは吸排気弁とカム山との間の隙間のことです。3㎜くらいだそう。
+<img src="kanaebridge.jpg" alt="かなえ大橋">
+いつも入港の時に潜る、かなえ大橋の下まで連れて行ってくれました。かなえ大橋は商港岸壁の近くにあります。</p>
+<p>更新が滞っていて、すみませんでした。理由は、新ブログのリリース準備をしていたからです。
+ぱっと見で違うかなと思います。
+主な機能は次の通りです。</p>
+<h2 id="ホームページの追加">ホームページの追加</h2>
+<p>ブログにアクセスしたら、最初に見えるページを作りました。連絡先も書いたので、ファンメッセージを送ってください。停泊中に返します。</p>
+<h2 id="レイアウトの刷新">レイアウトの刷新</h2>
+<p>背景を設定しました。画像がはみ出さないようにしたり、サムネイルを設定できるようにしたり、細かな修正をいくつかしました。</p>
+<h2 id="ナイトモードハイコントラストモード">ナイトモード（ハイコントラストモード）</h2>
+<p>ナイトモードにすると、文字が黄色になり、少しサイズが大きくなるようになりました。視覚に困難がある人も読みやすいブログを目指しています。</p>
+<h2 id="タグの整理">タグの整理</h2>
+<p>散逸していた<a href="/ColleusMXO/newatch-blog/tags/">タグ</a>を統廃合して、検索しやすくしました。
+よろしくお願いいたします。</p>
+
+                    
+                    <HR width="100%" id="EOF">
+		    <p style="color:#777;">Last modified on 2026-12-15</p>
+                    
+                </div>
+            </div>
+            
+            
+            <nav class="post-pagination">
+
+                
+                <a class="newer-posts" href="/ColleusMXO/newatch-blog/posts/2026_12/20261216/">
+			Next<br>試運転はやること多い
+                </a>
+                
+                
+                
+                <a class="older-posts" href="/ColleusMXO/newatch-blog/posts/2026_12/20261214/">
+			Previous<br>丸刈りと美術館まとめ
+                </a>
+                
+            </nav>
+            <div class="post-comment-wrapper">
+                
+
+
+
+
+
+
+
+
+
+
+
+
+            </div>
+        </div>
+    </div>
+
+
+                    </div>
+            </div><div id="sideContainer" class="side-container">
+    
+    <a class="a-block nav-head false" href="http://localhost:1313/ColleusMXO/newatch-blog/">
+    
+        <div class="nav-title">
+            たちばなこうたろうの寝ワッチ通信
+        </div>
+        
+    </a>
+
+    <div class="nav-link-list">
+        
+        
+            
+            
+            
+            
+            
+            <a class="a-block nav-link-item false" href="/ColleusMXO/newatch-blog/search/">
+                検索
+            </a>
+            
+        
+    </div>
+
+    
+
+    <div class="nav-footer">
+        
+Hugo Theme <a href="https://github.com/amazingrise/hugo-theme-diary">Diary</a> by <a href="https://risehere.net/">Rise</a>
+<br>
+Ported from <a href="https://mak1t0.cc/" target="_blank" rel="noreferrer noopener">Makito</a>'s <a href="https://github.com/SumiMakito/hexo-theme-journal/" target="_blank" rel="noreferrer noopener">Journal.</a> <br>
+<br>
+
+&copy;
+	
+	2026 たちばなこうたろうの寝ワッチ通信
+	
+
+    </div>
+    
+</div><div id="extraContainer" class="extra-container">
+    <div class="toc-wrapper">
+        
+
+        
+        <div class="toc">
+
+
+	<div class="toc-content">
+	
+		
+		
+		
+		<center>- CATALOG -</center>
+		
+		
+		<ul>
+			
+				
+				
+					
+						
+						
+						
+						
+							
+								
+									<ul>
+								
+							
+						
+						
+							<li>
+								<a href="#%e4%b8%b8%e5%88%88%e3%82%8a%e3%83%90%e3%82%ab%e6%b0%97%e4%bb%99%e6%b2%bc%e3%81%ab%e5%88%b0%e7%9d%80" class="nav-丸刈りバカ気仙沼に到着">
+									丸刈りバカ、気仙沼に到着。
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#%e3%83%9b%e3%83%bc%e3%83%a0%e3%83%9a%e3%83%bc%e3%82%b8%e3%81%ae%e8%bf%bd%e5%8a%a0" class="nav-ホームページの追加">
+									ホームページの追加
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#%e3%83%ac%e3%82%a4%e3%82%a2%e3%82%a6%e3%83%88%e3%81%ae%e5%88%b7%e6%96%b0" class="nav-レイアウトの刷新">
+									レイアウトの刷新
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#%e3%83%8a%e3%82%a4%e3%83%88%e3%83%a2%e3%83%bc%e3%83%89%e3%83%8f%e3%82%a4%e3%82%b3%e3%83%b3%e3%83%88%e3%83%a9%e3%82%b9%e3%83%88%e3%83%a2%e3%83%bc%e3%83%89" class="nav-ナイトモードハイコントラストモード">
+									ナイトモード（ハイコントラストモード）
+								</a>
+							</li>
+						
+						
+					
+				
+			
+				
+				
+					
+						
+						
+						
+						
+						
+							<li>
+								<a href="#%e3%82%bf%e3%82%b0%e3%81%ae%e6%95%b4%e7%90%86" class="nav-タグの整理">
+									タグの整理
+								</a>
+							</li>
+						
+						
+					
+				
+			
+		</ul>
+	</div>
+
+</div>
+        
+    </div>
+    <div class="pagination">
+        <a id="globalBackToTop" class="pagination-action animated-visibility" href="#top"
+            :class="{ invisible: scrollY == 0 }">
+            <i class="material-icons pagination-action-icon">
+                keyboard_arrow_up
+            </i>
+        </a>
+        
+        <a type="button" class="pagination-action" id="darkModeToggleButton">
+            <span class="material-icons pagination-action-icon" id="darkModeToggleIcon">
+                dark_mode
+            </span>
+        </a>
+        
+        
+    </div>
+</div>
+
+<div id="single-column-footer">
+Hugo Theme <a href="https://github.com/amazingrise/hugo-theme-diary">Diary</a> by <a href="https://risehere.net/">Rise</a>
+<br>
+Ported from <a href="https://mak1t0.cc/" target="_blank" rel="noreferrer noopener">Makito</a>'s <a href="https://github.com/SumiMakito/hexo-theme-journal/" target="_blank" rel="noreferrer noopener">Journal.</a> <br>
+<br>
+
+&copy;
+	
+	2026 たちばなこうたろうの寝ワッチ通信
+	
+</div>
+            </div>
+    
+    <script src="/ColleusMXO/newatch-blog/js/journal.js"></script></body>
+</html>

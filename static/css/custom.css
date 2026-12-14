@@ -1,0 +1,278 @@
+body.night {
+  background-color: #000 !important;
+  color: #ffeb00 !important;
+}
+
+body.night * {
+  color: #ffeb00 !important;
+}
+
+body.night a {
+  color: #fff36a !important;
+  text-decoration: underline;
+}
+
+body.night a:hover {
+  color: #fff !important;
+}
+
+body.night input,
+body.night textarea,
+body.night select {
+  background-color: #111 !important;
+  color: #ffeb00 !important;
+  border: 1px solid #ffeb00 !important;
+}
+
+/* 記事一覧などの背景 */
+body.night .post-list-container,
+body.night .post-item-wrapper,
+body.night .post-item {
+  background-color: #000 !important;
+}
+
+/* ダークモードの上部：夜空 */
+body.night #pageHead {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 220px;
+  background: linear-gradient(
+    to bottom,
+    #101827 0%,
+    #182a3b 66%,
+    #173b4b 100%
+  ) !important;
+}
+
+
+
+/* 記事ページの背景 */
+body.night #content,
+body.night #streamContainer {
+  background-color: #000 !important;
+}
+
+body.night .post-list-container,
+body.night .post,
+body.night .post-head-wrapper-text-only,
+body.night .post-body-wrapper,
+body.night .post-body {
+  background-color: #000 !important;
+  color: #ffeb00 !important;
+}
+
+body.night .post-title,
+body.night .post-meta,
+body.night .post-body {
+  color: #ffeb00 !important;
+}
+
+body.night .post a {
+  color: #ffe866 !important;
+}
+/* ダークモード時：記事本文を読みやすく */
+body.night .post-body {
+  font-size: 1.25rem !important; /* 約20px */
+  line-height: 1.8 !important;
+}
+
+/* ダークモード時：記事一覧の文字サイズ */
+
+
+body.night .post-item-summary,
+body.night .post-item-summary p {
+  font-size: 14pt !important;
+  line-height: 1.45 !important;
+}
+
+body.night .post-item-meta {
+  font-size: 12pt !important;
+  line-height: 1.45 !important;
+}
+
+/* 見出し：Markdownの #〜###### に対応 */
+body.night .post-body h1 {
+  font-size: 2.1rem !important;
+  line-height: 1.35 !important;
+}
+
+body.night .post-body h2 {
+  font-size: 1.8rem !important;
+  line-height: 1.4 !important;
+}
+
+body.night .post-body h3 {
+  font-size: 1.6rem !important; /* ### の見出し */
+  line-height: 1.45 !important;
+}
+
+body.night .post-body h4 {
+  font-size: 1.4rem !important;
+  line-height: 1.5 !important;
+}
+
+body.night .post-body h5 {
+  font-size: 1.25rem !important;
+  line-height: 1.5 !important;
+}
+
+body.night .post-body h6 {
+  font-size: 1.15rem !important;
+  line-height: 1.5 !important;
+}
+
+/* 見出しを本文から少し離す */
+body.night .post-body h1,
+body.night .post-body h2,
+body.night .post-body h3,
+body.night .post-body h4,
+body.night .post-body h5,
+body.night .post-body h6 {
+  margin-top: 1.6em;
+  margin-bottom: 0.7em;
+}
+/* ダークモード時だけ本文を読みやすく */
+body.night .post-body,
+body.night .post-body p,
+body.night .post-body li,
+body.night .home-content,
+body.night .home-content p,
+body.night .home-content li {
+  font-size: 14pt !important;
+  line-height: 1.45 !important;
+  letter-spacing: 0.1mm;
+}
+
+
+/* ダークモード切り替えアイコンを大きく */
+#darkModeToggleIcon2,
+#darkModeToggleIcon {
+  font-size: 32px !important;
+}
+#darkModeToggleButton2,
+#darkModeToggleButton {
+  min-width: 48px;
+  min-height: 48px;
+}
+/* トップページの記事一覧の本文が横にはみ出さないようにする */
+.post-item-info-wrapper,
+.post-item-summary {
+  min-width: 0;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+/* 記事一覧内の見出し・文章の長い文字列を折り返す */
+.post-item-summary h1,
+.post-item-summary h2,
+.post-item-summary h3,
+.post-item-summary p {
+  max-width: 100%;
+  box-sizing: border-box;
+  overflow-wrap: anywhere;
+}
+
+/* 記事一覧内の画像を表示領域の幅に収める */
+.post-item-summary img {
+  display: block;
+  max-width: 100% !important;
+  height: auto !important;
+  box-sizing: border-box;
+}
+body:not(.night) {
+  background-color: #ebdbeb;
+  /* --theme も同じ色に */
+
+  
+  position: relative;
+  isolation: isolate;
+
+  /* テーマが使う色変数も調整 */
+  --theme: #ebdbeb;
+  --entry: #fffaff;
+  --primary: #493449;
+  --content: #514451;
+  --secondary: #806d80;
+  --border: #ead7ea;
+}
+
+body:not(.night)::before {
+  content: "";
+  position: fixed;
+  inset: -100%;
+  z-index: -1;
+  pointer-events: none;
+  background-image: conic-gradient(
+    #eab8ea 25%,
+    transparent 0 50%,
+    #eab8ea 0 75%,
+    transparent 0
+  );
+  background-size: 80px 80px;
+  transform: scaleX(0.77) rotate(45deg);
+}
+
+body:not(.night) .home-content {
+  padding: 16px;
+}
+
+body:not(.night) article,
+body:not(.night) .post-entry,
+body:not(.night) .post-single,
+body:not(.night) .post-item-wrapper,
+body:not(.night) .home-content
+ {
+  background-color: #fffaff !important;
+  border: 0.5px solid #493449 !important;
+  border-radius: 4px;
+  box-shadow: 0 3px 12px rgba(90, 55, 90, 0.12);
+}
+
+/* 本文・見出し・リンク */
+body:not(.night) .post-content {
+  color: #514451 !important;
+}
+
+body:not(.night) .post-content h1,
+body:not(.night) .post-content h2,
+body:not(.night) .post-content h3 {
+  color: #493449 !important;
+}
+
+body:not(.night) .post-content a {
+  color: #a34fa3 !important;
+}
+/* ブログタイトルの枠 */
+body:not(.night) .nav-title {
+	
+  width: 9em;
+  box-sizing: content-box;
+  white-space: normal;
+  line-height: 1.4;
+  display: inline-block;
+  position: relative;
+  z-index: 1;
+  padding: 8px 20px;
+  border: 5px solid #f28585;
+  border-radius: 4px;
+  background-color: #fff3d1;
+  color: #493449;
+  box-shadow: 0 3px 10px rgba(120, 70, 120, 0.16);
+}
+
+
+/* タイトルは箱なしで白く表示 */
+body:not(.night) .post-head-wrapper .post-title {
+  position: relative;
+  z-index: 1;
+  color: #fffaff !important;
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  text-shadow: 0 2px 5px rgba(40, 25, 40, 0.8);
+}
+body:not(.night) .post-head-wrapper {
+  text-align: center;
+}

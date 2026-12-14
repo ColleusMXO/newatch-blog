@@ -1,0 +1,53 @@
+{{ define "main" }}
+
+    {{ $paginator := .Paginate (where .Site.RegularPages "Params.hidden" "!=" true) }}
+
+    {{ if eq $paginator.PageNumber 1 }}
+        {{ with .Content }}
+            <div class="home-content">
+                {{ . }}
+            </div>
+        {{ end }}
+    {{ end }}
+
+    <div class="post-list-container post-list-container-no-background">
+		{{ range $paginator.Pages }}
+			<div class="post-item-wrapper">
+				<div class="post-item post-item-no-divider">
+					<div class="post-item-info-wrapper">
+						<a href="{{ .RelPermalink }}" class="a-block">
+							<div class="post-item-title">
+								{{ .Title }}
+							</div>
+							<div class="post-item-summary">
+								{{ if .Description }}
+									{{ .Description }}
+								{{ else }}
+									{{ .Summary }}
+								{{ end }}
+							</div>
+							{{ partial "post-item-meta.html" . }}
+						</a>
+					</div>
+
+					{{ $featured_image := .Params.featured_image }}
+					{{ if $featured_image }}
+						{{ $image := .Resources.GetMatch $featured_image }}
+						<div class="post-item-image-wrapper">
+							<div class="post-item-image"
+								{{ if $image }}
+									{{ $thumbnail := $image.Resize "690x360" }}
+									style="background-image: url('{{ $thumbnail.RelPermalink }}')"
+								{{ else }}
+									style="background-image: url('{{ $featured_image | absURL }}')"
+								{{ end }}>
+							</div>
+						</div>
+					{{ end }}
+				</div>
+			</div>
+		{{ end }}
+
+    </div>
+
+{{ end }}

@@ -61,6 +61,17 @@
 
 
 
+<script>
+  if (localStorage.getItem("disable-goatcounter") !== "true") {
+    const script = document.createElement("script");
+    script.dataset.goatcounter = "https://newatch.goatcounter.com/count";
+    script.async = true;
+    script.src = "https://gc.zgo.at/count.js";
+    document.head.appendChild(script);
+  }
+</script>
+<link rel="stylesheet" href="/ColleusMXO/newatch-blog/css/custom.css">
+
 </head>
 <body>
     	<div id="app"><div class="single-column-drawer-container" id="drawer"
@@ -69,6 +80,16 @@
         <div class="drawer-menu">
             
             
+            
+                
+                
+                
+                
+                
+                <a class="a-block drawer-menu-item false" href="/ColleusMXO/newatch-blog/search/">
+                    検索
+                </a>
+                
             
             
         </div>
@@ -118,27 +139,7 @@
                     </div>
                 </div>
             </div>
-        </div><a href="/ColleusMXO/newatch-blog/posts/20261028/" class="a-block">
-            <div class="post-item-wrapper">
-                <div class="post-item post-item-no-gaps">
-                    <div class="post-item-info-wrapper">
-                        <div class="post-item-title">
-                            稚内は楽しかった
-                        </div>
-                        <div class="post-item-meta">
-    2026-10-28
-    &emsp;
-    
-    
-    
-    &emsp;
-    
-</div>
-
-                    </div>
-                </div>
-            </div>
-        </a></div>
+        </div></div>
 
 
                     </div>
@@ -154,6 +155,16 @@
 
     <div class="nav-link-list">
         
+        
+            
+            
+            
+            
+            
+            <a class="a-block nav-link-item false" href="/ColleusMXO/newatch-blog/search/">
+                検索
+            </a>
+            
         
     </div>
 
